@@ -1,5 +1,6 @@
 ﻿ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -43,6 +44,15 @@ Desktop UI shell (Cairo Shell peer) on an Erlang-style actor runtime in D — no
 link:https://github.com/Desktop-Tooling/grammaton-ui-shell/issues[Report Bug] ·
 link:https://github.com/Desktop-Tooling/grammaton-ui-shell/issues[Request Feature]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 

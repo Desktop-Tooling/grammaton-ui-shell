@@ -5,6 +5,13 @@ All notable changes to this project will be documented here.
 
 For longer narratives, see link:changelog-details/[changelog-details/].
 
+== 2026-11-15
+
+=== README contents list
+
+* The README contents list now sits under the header inside the expander.
+* Detail: link:changelog-details/2026-11-15%20-%20readme-contents-list.adoc[README contents list].
+
 == Timeline
 
 * 2026-09-27 — link:changelog-details/2026-09-27%20-%20grammaton%20branding%20and%20logos.adoc[Grammaton branding and logos] — product rename to Grammaton UI Shell; Desktop-Tooling home; logo assets and branding guide; docs clarify desktop shell vs CLI.
