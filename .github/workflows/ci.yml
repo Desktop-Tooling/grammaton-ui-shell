@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Build & Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-15]
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dlang-community/setup-dlang@v2
+        with:
+          compiler: ldc-latest
+
+      - name: Run libbeam_d tests
+        shell: bash
+        run: dub test :libbeam_d --compiler="$DC"
+
+      - name: Run actor-shell tests
+        shell: bash
+        run: dub test --compiler="$DC"
+
+      - name: Build and headless smoke test
+        shell: bash
+        run: |
+          dub build --compiler="$DC"
+          ./bin/actor-shell --headless-test

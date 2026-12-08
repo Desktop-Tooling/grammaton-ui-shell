@@ -5,6 +5,14 @@ All notable changes to this project will be documented here.
 
 For longer narratives, see link:changelog-details/[changelog-details/].
 
+== 2026-12-07
+
+=== Desktop ActorShell UI and standardized Updates & Diagnostics (Phase 5)
+
+* Built the desktop `actor_shell` application on `dui` + `dew` (`SoftwareBackend` + native Win32 host), dispatching live `libbeam_d` ping/pong actor fiber cycles with workspace and light/dark theme controls.
+* Integrated `app-essentials` + `dui.updates_diagnostics` (`Updates & Diagnostics` view) with SHA-256 verified GitHub Release updates, rotating logs, redacted debug info copy/dump export, and external log links.
+* Added `VERSION` (`0.1.0`), headless UI smoke test (`--headless-test`), unit tests, and `.github/workflows/{ci,release}.yml` emitting `latest.json`.
+
 == 2026-11-15
 
 === README contents list

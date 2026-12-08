@@ -2,8 +2,9 @@
 !.gitignore
 !README.adoc
 !CHANGELOG.adoc
-!MEMORIES.md
+!VERSION
 !dub.sdl
+!dub.selections.json
 !LICENSE
 
 !assets/
@@ -29,7 +30,10 @@ packages/**/*.a
 packages/**/*.dll
 packages/**/bin/
 !/.github/
+!/.github/dependabot.yml
 !/.github/workflows/
+!/.github/workflows/ci.yml
+!/.github/workflows/release.yml
 !/.github/workflows/encoding-guard.yml
 !/.editorconfig
 !/.gitattributes
