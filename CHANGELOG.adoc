@@ -1,3 +1,6 @@
+
+See also the link:https://desktop-tooling.github.io/docs/home/changelog/[Desktop Tooling Docs Hub Changelog].
+
 ﻿= Changelog
 :toc:
 
