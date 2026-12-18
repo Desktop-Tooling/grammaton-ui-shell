@@ -5,6 +5,12 @@ All notable changes to this project will be documented here.
 
 For longer narratives, see link:changelog-details/[changelog-details/].
 
+== 2026-12-18
+
+=== Dependency updates
+
+* Updated `dew` to `0.1.16` and `dui` to `0.1.15`.
+
 == 2026-12-07
 
 === Desktop ActorShell UI and standardized Updates & Diagnostics (Phase 5)
